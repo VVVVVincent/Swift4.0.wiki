@@ -88,11 +88,6 @@ class ViewController: UIViewController {
             // 调用返回函数
             currentValue = funcValue(currentValue)
         }
-
-
-
-
-
     }
 
     //MARK: - 定义函数
